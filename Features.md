@@ -109,6 +109,7 @@ The search box at the top of the options finds any of them, and pointing at a sw
 | Minimap: who pinged | on | When someone pings the minimap, their name is shown on it for a moment. |
 | World map: group in class colors | on | Your party or raid on the world map as dots in class colors; point at one for the name. The game gives no positions inside dungeons and raids. |
 | Smaller world map | off | The world map opens at three quarters of its size (/fgui mapsize to change) and fades while you move, so you can walk with it open. |
+| Always open the world map windowed | off | The world map always opens as a window, not full screen. The button at the map's top right still switches it for that time. A map add-on's own window setting can override this. |
 | Flight timer | on | A bar with the time left on a flight path. A route's time is learned the first time you fly it; until then the bar counts up. |
 | Info bar | on | A thin bar at the top: frame rate, latency, durability, gold and time. |
 | Info bar: bags, friends, guild | on | Adds free bag slots, friends and guild online, and a mail note to the info bar. |
@@ -188,6 +189,7 @@ The quest guide's two switches are on the Guide tab of `/fgui`. Every setting fo
 | The route on the map | on | The route's stops, numbered, and the line between them on the world map. |
 | Quest areas on the map | on | A mark on each area with quests the planner found, brighter where the experience comes faster. |
 | Use TomTom's arrow when TomTom is loaded | on | The step you are on goes to TomTom's arrow instead of this add-on's. |
+| Arrow points to the nearest quest mob | on | On a step to kill or collect, the arrow points to the nearest creature or object you still need in your zone, with its name and how far it is. Needs Questie; off, it points to the step's place. |
 | Race your best | off | The panel says how far ahead or behind you are of your fastest character's time at this level. |
 | Where you left off, at login | on | When you log in, a line says where you were on the route and what comes next. |
 | Find a group button | on | A group quest on the panel gets a button that writes a line asking for a group. It only fills your chat box: you send it. |
